@@ -1,0 +1,14 @@
+body {
+  background-color: #f1f3ee; /* Soft Sage / Tea Green */
+  font-family: 'Georgia', serif; /* Serif fonts feel more organic/literary */
+  font-size: 20px;
+  line-height: 1.6;          /* Better spacing for a relaxed feel */
+}
+
+h1 {
+  color: #3e4c3f;           /* Deep Forest Green */
+}
+
+p {
+  color: #4a4a4a;           /* Dark Stone Grey */
+}
